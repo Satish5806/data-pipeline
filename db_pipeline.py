@@ -7,6 +7,7 @@ from sqlalchemy.exc import OperationalError
 
 # 1. Initialize the ORM Base Class
 Base = declarative_base()
+<<<<<<< HEAD
 
 # 2. Define the Target Database Table Schema
 class StockPrice(Base):
